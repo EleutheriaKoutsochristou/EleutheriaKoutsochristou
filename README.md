@@ -30,4 +30,25 @@ I specialize in **full-stack web development**, **robust backend systems**, and 
 **Databases, DevOps & Tools**  
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Firebase](
+![Firebase](https://img.shields.io/badge/Cloud_Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[MyDesk](https://github.com/EleutheriaKoutsochristou/MyDesk-backend)** | End-to-end hot-desking platform managing floor/desk inventories, dynamic date-based availability, stateless JWT auth with RBAC, and Alembic migrations. | `Python` `FastAPI` `React` `TypeScript` `PostgreSQL` `Docker` |
+| **[CityFlow](https://github.com/EleutheriaKoutsochristou/CityFlow)** | Multi-role native Android app for urban mobility & accessibility with real-time reactive streams, Haversine clustering (<50m), geofencing, and dynamic dispatch prioritization. | `Kotlin` `Jetpack Compose` `MVVM` `Clean Architecture` `Firestore` |
+| **[Logistics API](https://github.com/EleutheriaKoutsochristou/Logistics_API)** | 3-tier logistics REST API utilizing Factory & Strategy design patterns, non-blocking `@Async` workflows, and delayed-order/revenue analytics. | `Java 17` `Spring Boot 3` `Hibernate JPA` `PostgreSQL` |
+| **[TrackingApp](https://github.com/EleutheriaKoutsochristou/TrackingApp)** | Distributed MapReduce cluster in Java using TCP/IP sockets & multi-threading to parse GPX telemetry files, paired with an Android client. | `Java` `Android SDK` `TCP Sockets` `Multi-threading` `MapReduce` |
+
+---
+
+### 📫 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eleutheria-koutsochristou)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:koutsochristou.eleutheria@gmail.com)
