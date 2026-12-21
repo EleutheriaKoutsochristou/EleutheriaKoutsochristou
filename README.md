@@ -1,6 +1,6 @@
 # Hi there, I'm Eleutheria Koutsochristou 👋
 
-🎓 **MSc Candidate in Advanced Information Systems (Software Development & AI)** at the University of Piraeus **  
+🎓 **MSc Candidate in Advanced Information Systems (Software Development & AI)** at the University of Piraeus 
 💻 **BSc in Computer Science** from Athens University of Economics and Business (AUEB)
 
 I specialize in **full-stack web development**, **robust backend systems**, and **clean software architecture**. I enjoy building scalable APIs, containerized microservices, and reactive mobile applications using modern engineering practices.
